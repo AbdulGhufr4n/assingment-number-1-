@@ -1,0 +1,34 @@
+body {
+    background-color: whitesmoke;
+}
+.container {
+    width: 500px;
+    height: 500px;
+    border: 3px solid red;
+    margin: 100px auto;
+    position: relative;
+}
+.corner {
+    width: 70px;
+    height: 70px;
+    background-color: red;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.corner:nth-child(1) { top: -15px; left: -15px; }
+.corner:nth-child(2) { top: -15px; right: -15px; }
+.corner:nth-child(3) { bottom: -15px; left: -15px; }
+.corner:nth-child(4) { bottom: -15px; right: -15px; }
+
+.side-circle {
+    width: 70px;
+    height: 70px;
+    background-color: red;
+    border-radius: 50%;
+    position: fixed;
+    top: 40%;
+}
+
+.side-circle.left { left: 300px; }
+.side-circle.right { right: 300px; }
